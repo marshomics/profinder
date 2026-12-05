@@ -1,5 +1,20 @@
 # ProFinder
 
+> [!IMPORTANT]
+> **ProFinder Service Availability**
+>
+> The ProFinder web server is currently inaccessible due to a recent
+> cyberattack on the university. We hope to restore access soon.
+>
+> In the meantime, you can download ProFinder from this GitHub
+> repository and run it locally by following the installation
+> and usage instructions provided below.
+>
+> We apologize for the inconvenience and appreciate your patience
+> and understanding.
+>
+> — The ProFinder Team
+
 <img src="pipeline.png" alt="ProFinder pipeline overview" width="100%">
 
 ProFinder extracts high-confidence constitutive promoter candidates from a single bacterial or archaeal genome assembly. Given a FASTA file, it returns a curated shortlist of promoter sequences upstream of conserved single-copy housekeeping genes, oriented 5'→3' and ready for use in expression constructs, reporter systems, or metabolic engineering.
