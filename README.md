@@ -1,7 +1,7 @@
 # ProFinder
 
 > [!IMPORTANT]
-> **ProFinder Service Availability**
+> **ProFinder Service Availability** (14/Dec/2026)
 >
 > The ProFinder web server is currently inaccessible due to a recent
 > cyberattack on the university. We hope to restore access soon.
